@@ -2,62 +2,89 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090909">
-  <meta name="description" content="SPYDERBLOXY — Roblox gameplay, funny moments, challenges and adventures.">
+  <meta name="description" content="SPYDERBLOXY — Roblox gameplay, funny moments, challenges, adventures and Shorts. Join the Spider Squad!">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SPYDERBLOXY | Roblox Gaming">
+  <meta property="og:description" content="Crazy Roblox gameplay, funny moments, challenges and adventures.">
+  <meta property="og:url" content="https://spyderbloxy.github.io/spyderbloxy-website/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23090909'/%3E%3Cpath d='M50 18v64M18 50h64M27 27l46 46M73 27L27 73M50 18l-8 10m8-10 8 10M50 82l-8-10m8 10 8-10M18 50l10-8m-10 8 10 8M82 50l-10-8m10 8-10 8' stroke='%23ff3038' stroke-width='7' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
   <title>SPYDERBLOXY | Roblox Gaming</title>
   <style>
-    :root{--red:#ff3038;--bg:#090909;--panel:#151515;--muted:#bdbdbd;--white:#fff}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
-    header{position:sticky;top:0;z-index:5;background:#090909ed;border-bottom:1px solid #292929;backdrop-filter:blur(10px)}
-    nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:1px;font-size:1.35rem}.brand span{color:var(--red)}.navlinks{display:flex;gap:24px;font-weight:700;font-size:.95rem}.navlinks a:hover{color:var(--red)}
-    .hero{min-height:570px;display:grid;place-items:center;text-align:center;padding:90px 0;background:radial-gradient(ellipse at 50% 35%,#641217 0%,#21090b 34%,#090909 72%)}
-    .eyebrow{color:#ff777c;text-transform:uppercase;letter-spacing:4px;font-weight:800;font-size:.82rem}.hero h1{font-size:clamp(2.7rem,8vw,5.8rem);line-height:1.02;margin:15px 0;font-weight:1000;letter-spacing:-2px}.hero h1 span{color:var(--red)}.hero p{max-width:650px;margin:18px auto;color:#e1e1e1;font-size:1.12rem}
-    .btn{display:inline-block;margin:12px 7px;padding:13px 22px;border-radius:8px;background:var(--red);font-weight:900;border:1px solid var(--red);transition:.2s}.btn:hover{transform:translateY(-2px);background:#d91d26}.btn.secondary{background:transparent;border-color:#777}.btn.secondary:hover{border-color:var(--red);color:#ff777c}
-    section{padding:76px 0}.section-title{text-align:center;font-size:clamp(2rem,5vw,3rem);margin:0 0 12px}.section-title span{color:var(--red)}.sub{text-align:center;color:var(--muted);max-width:650px;margin:0 auto 36px}
-    .video-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}.video-note{color:#aaa;text-align:center;font-size:.9rem;margin-top:14px}.about{background:#101010}.about-inner{max-width:780px;margin:auto;text-align:center}.about-inner p{color:#d0d0d0}.profile-mark{width:112px;height:112px;margin:0 auto 20px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#3a1114,#090909 72%);border:3px solid var(--red);font-size:3.3rem;box-shadow:0 0 25px #ff303833}
-    .socials{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}.socials a{padding:12px 18px;border:1px solid #444;border-radius:9px;font-weight:800}.socials a:hover{border-color:var(--red);color:#ff777c}
-    footer{border-top:1px solid #292929;text-align:center;padding:25px 0;color:#aaa;font-size:.9rem}footer strong{color:var(--red)}
-    @media(max-width:700px){nav{flex-direction:column;padding:14px 0}.navlinks{gap:16px;flex-wrap:wrap;justify-content:center}.hero{min-height:500px}section{padding:58px 0}}
+    :root{color-scheme:dark;--red:#ff3038;--red2:#ff656b;--bg:#080808;--panel:#141414;--panel2:#1b1112;--line:#303030;--muted:#bdbdbd;--white:#fff;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--white);font:16px/1.65 Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid var(--red2);outline-offset:4px}.wrap{width:min(var(--max),92%);margin:auto}
+    .skip{position:absolute;left:-9999px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:20}.skip:focus{left:8px}
+    header{position:sticky;top:0;z-index:10;background:#090909ed;border-bottom:1px solid #292929;backdrop-filter:blur(12px)}nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:1000;letter-spacing:1px;font-size:1.3rem}.brand span,.red{color:var(--red)}.navlinks{display:flex;gap:22px;font-weight:800;font-size:.94rem}.navlinks a{color:#eee}.navlinks a:hover{color:var(--red)}
+    .hero{min-height:590px;display:grid;place-items:center;text-align:center;padding:90px 0 100px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 36%,#641217 0%,#26090c 36%,#080808 75%)}.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(transparent 70%,var(--bg))}.hero-content{position:relative;z-index:1}.eyebrow{color:#ff8589;text-transform:uppercase;letter-spacing:4px;font-weight:900;font-size:.8rem}.hero h1{font-size:clamp(2.8rem,8vw,6rem);line-height:1.02;margin:16px 0;font-weight:1000;letter-spacing:-2px}.hero h1 span{color:var(--red);text-shadow:0 0 28px #ff30384d}.hero p{max-width:680px;margin:20px auto;color:#e1e1e1;font-size:1.12rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:10px 6px 0;padding:13px 21px;border-radius:9px;background:var(--red);font-weight:900;border:1px solid var(--red);transition:transform .2s,background .2s,border-color .2s}.btn:hover{transform:translateY(-3px);background:#d91d26;border-color:#d91d26}.btn.secondary{background:transparent;border-color:#666}.btn.secondary:hover{border-color:var(--red);color:var(--red2);background:#ff303810}
+    section{padding:78px 0}.section-title{text-align:center;font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin:0 0 12px}.section-title span{color:var(--red)}.sub{text-align:center;color:var(--muted);max-width:690px;margin:0 auto 36px}
+    .feature{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:stretch}.feature-main,.feature-side,.game-card,.promise{background:linear-gradient(145deg,#191919,#101010);border:1px solid var(--line);border-radius:16px;padding:28px}.feature-main{background:radial-gradient(ellipse at 85% 10%,#4c1015 0%,#1a1112 48%,#121212 100%);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:245px}.tag{display:inline-block;color:#ff9a9e;border:1px solid #813238;border-radius:99px;padding:4px 11px;font-size:.76rem;font-weight:900;letter-spacing:1px;text-transform:uppercase}.feature h3{font-size:1.8rem;line-height:1.2;margin:14px 0 8px}.feature p{color:#ccc;margin:0}.feature-side{display:flex;flex-direction:column;justify-content:center;gap:12px}.feature-side a{border:1px solid #444;border-radius:10px;padding:14px;font-weight:900}.feature-side a:hover{border-color:var(--red);color:var(--red2)}.feature-side small{color:var(--muted)}
+    .games{background:#101010}.game-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.game-card{transition:transform .2s,border-color .2s}.game-card:hover{transform:translateY(-4px);border-color:#a52a30}.game-icon{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;background:#351014;color:#ff8589;font-size:1.5rem;font-weight:900}.game-card h3{margin:14px 0 4px}.game-card p{margin:0;color:var(--muted);font-size:.94rem}.game-card a{display:inline-block;margin-top:14px;color:var(--red2);font-weight:900}
+    .about-inner{max-width:790px;margin:auto;text-align:center}.profile-mark{width:116px;height:116px;margin:0 auto 20px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#421216,#090909 72%);border:3px solid var(--red);font-size:3.1rem;box-shadow:0 0 28px #ff303833}.about-inner p{color:#d0d0d0}.promise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}.promise{padding:18px}.promise strong{display:block;color:#fff}.promise span{font-size:.9rem;color:var(--muted)}
+    .socials{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}.socials a{padding:12px 18px;border:1px solid #444;border-radius:9px;font-weight:900;transition:.2s}.socials a:hover{border-color:var(--red);color:var(--red2);transform:translateY(-2px)}
+    .final-cta{text-align:center;background:radial-gradient(ellipse at 50% 100%,#421014 0%,#101010 70%)}.final-cta p{color:var(--muted)}
+    footer{border-top:1px solid #292929;text-align:center;padding:26px 0;color:#aaa;font-size:.9rem}footer strong{color:var(--red)}footer .fine{font-size:.78rem;color:#777;margin-top:5px}
+    @media(max-width:760px){nav{flex-direction:column;padding:13px 0;gap:8px}.navlinks{gap:14px;flex-wrap:wrap;justify-content:center;font-size:.88rem}.hero{min-height:510px;padding:75px 0}.feature{grid-template-columns:1fr}.game-grid{grid-template-columns:1fr}.promise-grid{grid-template-columns:1fr}section{padding:60px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
   </style>
 </head>
 <body>
-  <header><div class="wrap"><nav>
-    <a class="brand" href="#home">SPYDER<span>BLOXY</span> 🕷️</a>
-    <div class="navlinks"><a href="#home">Home</a><a href="#videos">Videos</a><a href="#about">About</a><a href="#socials">Socials</a></div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap"><nav aria-label="Main navigation">
+    <a class="brand" href="#home" aria-label="SPYDERBLOXY home">SPYDER<span>BLOXY</span> 🕷️</a>
+    <div class="navlinks"><a href="#home">Home</a><a href="#videos">Videos</a><a href="#games">Games</a><a href="#about">About</a><a href="#socials">Socials</a></div>
   </nav></div></header>
-  <main>
-    <section class="hero" id="home"><div class="wrap">
+  <main id="main">
+    <section class="hero" id="home"><div class="wrap hero-content">
       <div class="eyebrow">Welcome to the Spider Squad</div>
       <h1>YO GAMERS!<br>WHAT'S <span>UP?!</span></h1>
-      <p>Get ready for CRAZY Roblox action — epic gameplay, hilarious moments, wild challenges and unexpected wins!</p>
-      <a class="btn" href="https://youtube.com/@spyderbloxy" target="_blank" rel="noopener noreferrer">▶ WATCH ON YOUTUBE</a>
-      <a class="btn secondary" href="#about">MEET SPYDERBLOXY</a>
+      <p>Get ready for Roblox adventures, funny moments, wild challenges and unexpected wins. New experiences, big reactions and good vibes — all in the SPYDERBLOXY squad!</p>
+      <a class="btn" href="https://www.youtube.com/@spyderbloxy" target="_blank" rel="noopener noreferrer">▶ Visit YouTube</a>
+      <a class="btn secondary" href="#videos">Explore the videos ↓</a>
     </div></section>
     <section id="videos"><div class="wrap">
-      <h2 class="section-title">LATEST <span>VIDEOS</span></h2>
-      <p class="sub">Catch the latest Roblox adventures on the SPYDERBLOXY YouTube channel.</p>
-      <div class="video-actions"><a class="btn" href="https://www.youtube.com/@spyderbloxy/videos" target="_blank" rel="noopener noreferrer">▶ WATCH LATEST UPLOADS</a><a class="btn secondary" href="https://www.youtube.com/@spyderbloxy/shorts" target="_blank" rel="noopener noreferrer">⚡ WATCH SHORTS</a></div><p class="video-note">New videos and Roblox adventures are waiting on the SPYDERBLOXY channel!</p>
+      <h2 class="section-title">THE <span>VIDEO ZONE</span></h2>
+      <p class="sub">Find full Roblox adventures and quick highlights. The buttons open the channel's live video lists, so visitors can see the newest uploads.</p>
+      <div class="feature">
+        <div class="feature-main"><span class="tag">Start watching</span><h3>Ready for your next Roblox adventure?</h3><p>Head to the channel and choose the video that looks the most fun. Every upload brings a new moment to the Spider Squad.</p><a class="btn" href="https://www.youtube.com/@spyderbloxy/videos" target="_blank" rel="noopener noreferrer">▶ Browse all videos</a></div>
+        <div class="feature-side"><a href="https://www.youtube.com/@spyderbloxy/shorts" target="_blank" rel="noopener noreferrer">⚡ Watch YouTube Shorts</a><a href="https://www.youtube.com/@spyderbloxy?sub_confirmation=1" target="_blank" rel="noopener noreferrer">🕷️ Visit / Subscribe on YouTube</a><small>Video links open YouTube in a new tab. No fake views or autoplay.</small></div>
+      </div>
     </div></section>
-    <section class="about" id="about"><div class="wrap about-inner">
-      <div class="profile-mark" aria-label="SPYDERBLOXY spider emblem">🕷️</div><h2 class="section-title">ABOUT <span>SPYDERBLOXY</span></h2>
+    <section class="games" id="games"><div class="wrap">
+      <h2 class="section-title">ROBLOX <span>GAME ZONE</span></h2>
+      <p class="sub">A home for all kinds of Roblox fun. Explore different styles of games and discover your next adventure.</p>
+      <div class="game-grid">
+        <article class="game-card"><div class="game-icon">⚔</div><h3>Adventure & Action</h3><p>Quests, exploration, battles and exciting in-game challenges.</p><a href="https://www.roblox.com/discover/" target="_blank" rel="noopener noreferrer">Explore Roblox ↗</a></article>
+        <article class="game-card"><div class="game-icon">🏗</div><h3>Tycoon & Simulator</h3><p>Build, collect, upgrade and try out creative simulator worlds.</p><a href="https://www.roblox.com/discover/" target="_blank" rel="noopener noreferrer">Explore Roblox ↗</a></article>
+        <article class="game-card"><div class="game-icon">🎯</div><h3>Obbies & Challenges</h3><p>Test your timing, try tricky obstacle courses and have fun.</p><a href="https://www.roblox.com/discover/" target="_blank" rel="noopener noreferrer">Explore Roblox ↗</a></article>
+      </div>
+    </div></section>
+    <section id="about"><div class="wrap about-inner">
+      <div class="profile-mark" role="img" aria-label="Temporary SPYDERBLOXY spider emblem">🕷️</div>
+      <h2 class="section-title">ABOUT <span>SPYDERBLOXY</span></h2>
       <p>🔥 YO GAMERS! WHAT'S UP?! 🔥 Welcome to SPYDERBLOXY 🕷️</p>
-      <p>Here you'll find insane Roblox gameplay, hilarious funny moments, epic challenges and adventures, clutch moments, unexpected wins and crazy fails.</p>
+      <p>Here you'll find Roblox gameplay, hilarious funny moments, epic challenges and adventures, clutch moments, unexpected wins and crazy fails.</p>
       <p>If you're a Roblox fan, you're in the RIGHT PLACE! Join the Spider Squad and let's play, let's win, let's dominate!</p>
+      <div class="promise-grid">
+        <div class="promise"><strong>🎮 Gaming first</strong><span>Fun, original Roblox content.</span></div>
+        <div class="promise"><strong>🤝 Respect everyone</strong><span>Friendly play and positive vibes.</span></div>
+        <div class="promise"><strong>✨ Keep it real</strong><span>Honest titles and thumbnails.</span></div>
+      </div>
     </div></section>
     <section id="socials"><div class="wrap">
       <h2 class="section-title">JOIN THE <span>SQUAD</span></h2>
-      <p class="sub">Follow SPYDERBLOXY and stay connected.</p>
+      <p class="sub">Follow the official SPYDERBLOXY pages and keep up with new uploads.</p>
       <div class="socials">
-        <a href="https://youtube.com/@spyderbloxy" target="_blank" rel="noopener noreferrer">YouTube</a>
-        <a href="https://www.instagram.com/spyderbloxy.official/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://www.facebook.com/profile.php?id=61597896562693" target="_blank" rel="noopener noreferrer">Facebook</a>
-        <a href="https://www.threads.com/@spyderbloxy.official" target="_blank" rel="noopener noreferrer">Threads</a>
-        <a href="https://x.com/SpyderBloxy" target="_blank" rel="noopener noreferrer">X</a>
+        <a href="https://youtube.com/@spyderbloxy" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+        <a href="https://www.instagram.com/spyderbloxy.official/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        <a href="https://www.facebook.com/profile.php?id=61597896562693" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+        <a href="https://www.threads.com/@spyderbloxy.official" target="_blank" rel="noopener noreferrer">Threads ↗</a>
+        <a href="https://x.com/SpyderBloxy" target="_blank" rel="noopener noreferrer">X ↗</a>
       </div>
     </div></section>
+    <section class="final-cta"><div class="wrap"><h2 class="section-title">LET'S PLAY. <span>LET'S WIN.</span></h2><p>Thanks for visiting the SPYDERBLOXY website. See you in the next Roblox adventure!</p><a class="btn" href="https://www.youtube.com/@spyderbloxy" target="_blank" rel="noopener noreferrer">▶ Join the Spider Squad</a></div></section>
   </main>
-  <footer>© 2026 <strong>SPYDERBLOXY</strong> · LET'S PLAY. LET'S WIN. LET'S DOMINATE! 🕷️</footer>
+  <footer><div class="wrap">© 2026 <strong>SPYDERBLOXY</strong> · LET'S PLAY. LET'S WIN. LET'S DOMINATE! 🕷️<div class="fine">A fan-made Roblox gaming channel website. Not affiliated with or endorsed by Roblox Corporation.</div></div></footer>
 </body>
 </html>
